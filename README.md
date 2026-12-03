@@ -6,6 +6,16 @@ An AI-powered precision agriculture platform that provides crop recommendations 
 
 **🚀 Try it now:** [https://agritech-advisor.streamlit.app/](https://agritech-advisor.streamlit.app/)
 
+## My contribution
+
+Team project (DEPI Round 3, team of 4). My part:
+
+- Data preprocessing pipelines for the soil-status classifier and the water-needed regressor: data cleaning, outlier detection, merging and feature engineering.
+- Training and evaluation of the irrigation classification and water-amount regression models (CatBoost), with hyperparameter tuning and a classification comparison notebook.
+- Dataset preparation and the model test suites.
+
+The Streamlit dashboard, MLflow setup, IoT ingestion (ESP32/MQTT/FastAPI) and the Gemini assistant were built by my teammates.
+
 ## � Overview
 
 - Crop recommendation with soil type feature (99.32% accuracy)
