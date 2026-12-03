@@ -16,7 +16,7 @@ Team project (DEPI Round 3, team of 4). My part:
 
 The Streamlit dashboard, MLflow setup, IoT ingestion (ESP32/MQTT/FastAPI) and the Gemini assistant were built by my teammates.
 
-## � Overview
+##  Overview
 
 - Crop recommendation with soil type feature (99.32% accuracy)
 - Smart irrigation decision (CatBoost classifier with Optuna optimization)
